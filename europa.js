@@ -1,97 +1,64 @@
+
 const shelvesData = [
-  alert("NEUE EUROPAFLIX-JAVASCRIPT-DATEI GELADEN!");
   {
-    name: "🔥 Trending in Europe",
-    subtitle: "Die großen Fragen unserer Medienwelt",
+    name: "01 — EUROPE INVESTS",
+    subtitle: "Welche europäischen Mitgliedstaaten fördern Kultur?",
+    accent: "#f6d65b",
     items: [
-      ["Hollywood vs. Europe", "Wer dominiert die Leinwand?", "FILM INDUSTRY", "#ff4c83", "01"],
-      ["The 30% Rule", "Eine Quote für europäische Geschichten?", "STREAMING", "#5ce5e6", "30%"],
-      ["The Spotify Question", "Wer verdient eigentlich an Musik?", "MUSIC BUSINESS", "#b99aff", "♫"],
-      ["Culture Under Pressure", "Kann Europa seine Vielfalt schützen?", "CULTURAL IDENTITY", "#f6d65b", "EU"],
-      ["The Global Players", "Wer kontrolliert unsere Bildschirme?", "MEDIA POWER", "#ff884c", "▶"]
+      ["Who Supports Culture?", "Wie fördern europäische Staaten ihre Kultur?", "MEMBER STATES", "#f6d65b", "EU"],
+      ["Different Systems", "Warum funktioniert Kulturförderung überall anders?", "FUNDING SYSTEMS", "#ffad5c", "27"],
+      ["Funding the Film Industry", "Wie Staaten ihre Filmbranche unterstützen", "FILM FUNDING", "#ff4c83", "🎬"],
+      ["Music Gets Support Too", "Welche Unterstützung gibt es für Musik?", "MUSIC FUNDING", "#b99aff", "♫"],
+      ["One Europe, Many Models", "Was unterscheidet nationale Fördermodelle?", "COMPARISON", "#5ce5e6", "↔"]
     ]
   },
   {
-    name: "🎬 Hollywood vs. Europe",
-    subtitle: "Film, Kino und die europäische Filmbranche",
+    name: "02 — MUSIC MATTERS",
+    subtitle: "Musik, Streaming und die Zukunft europäischer Künstler*innen",
+    accent: "#b99aff",
     items: [
-      ["The Box Office Battle", "Europäische Filme im Wettbewerb", "FILM MARKET", "#ff4c83", "€"],
-      ["Save Independent Cinema", "Warum kleine Filmproduktionen Unterstützung brauchen", "CINEMA", "#ffad5c", "★"],
+      ["The Spotify Question", "Wie kommt Geld von Streams bei Artists an?", "STREAMING ECONOMY", "#b99aff", "♫"],
+      ["Where Does the Money Go?", "Wer verdient an einem Song?", "ROYALTIES", "#ff4c83", "€"],
+      ["Who Owns the Song?", "Urheberrecht und Musikrechte", "COPYRIGHT", "#f6d65b", "©"],
+      ["Independent or Invisible?", "Wie sichtbar sind kleinere Artists?", "MUSIC INDUSTRY", "#5ce5e6", "♪"],
+      ["Music Without Borders", "Europäische Musik im globalen Wettbewerb", "EUROPEAN MUSIC", "#ff884c", "🌍"]
+    ]
+  },
+  {
+    name: "03 — THE EUROPEAN FILM INDUSTRY",
+    subtitle: "Film, Kino und die europäische Filmbranche",
+    accent: "#ff4c83",
+    items: [
+      ["Hollywood vs. Europe", "Wer dominiert die Kinoleinwände?", "FILM INDUSTRY", "#ff4c83", "VS"],
       ["Creative Europe: MEDIA", "Wie die EU Film und Kino fördert", "EU FUNDING", "#c99aff", "EU"],
+      ["The Box Office Battle", "Europäische Filme im Wettbewerb", "FILM MARKET", "#ffad5c", "€"],
       ["A Film Without Borders", "Europäische Koproduktionen", "CO-PRODUCTION", "#5ce5e6", "↗"],
       ["The Festival Circuit", "Filmfestivals als internationale Bühne", "FESTIVALS", "#f6d65b", "✦"]
     ]
   },
   {
-    name: "🎧 Behind the Music",
-    subtitle: "Streaming, Geld und kreative Freiheit",
-    items: [
-      ["The Spotify Question", "Wie funktioniert die Vergütung?", "STREAMING ECONOMY", "#b99aff", "♫"],
-      ["Where Does the Money Go?", "Was kommt bei Künstler*innen an?", "ROYALTIES", "#ff4c83", "€"],
-      ["Independent or Invisible?", "Wie sichtbar ist europäische Musik?", "MUSIC INDUSTRY", "#5ce5e6", "♪"],
-      ["Who Owns the Song?", "Urheberrecht und Musikrechte", "COPYRIGHT", "#f6d65b", "©"],
-      ["Music Without Borders", "Europäische Musik im globalen Markt", "EUROPEAN MUSIC", "#ff884c", "♫"]
-    ]
-  },
-  {
-    name: "📺 Who controls the Stream?",
-    subtitle: "Streamingplattformen und die Regeln der EU",
-    items: [
-      ["The 30% Rule", "Die europäische Quote erklärt", "AVMSD", "#5ce5e6", "30%"],
-      ["Visibility Matters", "Reicht es, nur im Katalog zu sein?", "PROMINENCE", "#ff4c83", "★"],
-      ["Netflix: Global Player", "Wie viel Macht haben Plattformen?", "PLATFORM POWER", "#ff884c", "N"],
-      ["Who Pays for Culture?", "Finanzielle Beiträge der Plattformen", "EU REGULATION", "#f6d65b", "€"],
-      ["The Algorithm", "Wer entscheidet, was wir entdecken?", "RECOMMENDATIONS", "#b99aff", "AI"]
-    ]
-  },
-  {
-    name: "🌍 Culture Without Borders",
-    subtitle: "Vielfalt, Identität und Europas Zukunft",
-    items: [
-      ["Many Voices, One Europe", "Was bedeutet kulturelle Vielfalt?", "CULTURAL DIVERSITY", "#f6d65b", "✦"],
-      ["The Language Barrier", "Kleine Sprachen, große Geschichten", "LANGUAGE", "#5ce5e6", "A–Z"],
-      ["Made in Europe", "Wie wettbewerbsfähig ist Europa?", "CREATIVE ECONOMY", "#ff884c", "EU"],
-      ["The European Identity", "Gibt es eine gemeinsame Kultur?", "IDENTITY", "#b99aff", "★"],
-      ["The Future of Creativity", "KI, Plattformen und neue Chancen", "FUTURE", "#ff4c83", "∞"]
-    ]
-  },
-  {
-    name: "🏛️ Inside the EU",
-    subtitle: "Wer entscheidet eigentlich über Kulturpolitik?",
+    name: "04 — INSIDE THE EU",
+    subtitle: "Welche Organe entscheiden über Europas Kulturpolitik?",
+    accent: "#5ce5e6",
     items: [
       ["The European Commission", "Wer macht Vorschläge und setzt Programme um?", "EU INSTITUTIONS", "#5ce5e6", "EC"],
-      ["Parliament vs. Council", "Wer beschließt die Regeln?", "LEGISLATION", "#b99aff", "EU"],
-      ["The Member States", "Warum Kulturpolitik oft national bleibt", "MEMBER STATES", "#f6d65b", "27"],
-      ["Creative Europe", "Das Förderprogramm der EU", "FUNDING", "#ff4c83", "€"],
-      ["The Culture Debate", "Wer will mehr Schutz – und wer nicht?", "POLITICAL DEBATE", "#ff884c", "?!"]
+      ["The European Parliament", "Wie vertreten Abgeordnete die Bürger*innen?", "DEMOCRACY", "#b99aff", "EP"],
+      ["The Council of the EU", "Wie bringen Mitgliedstaaten ihre Interessen ein?", "MEMBER STATES", "#f6d65b", "CO"],
+      ["Who Makes the Rules?", "Wie entstehen EU-Gesetze?", "LEGISLATION", "#ff4c83", "§"],
+      ["Who Decides the Funding?", "Wer gestaltet und beschließt Förderprogramme?", "EU FUNDING", "#ff884c", "€"]
     ]
   }
 ];
 
-// Inhalte für einzelne Episoden.
-// Noch offene Stellen sind bewusst als Platzhalter gekennzeichnet.
 const episodes = {
-  "Hollywood vs. Europe": {
-    intro: "Zwei Filmwelten, ein Kinomarkt. Wie behauptet sich das europäische Kino gegen die internationale Konkurrenz?",
-    accent: "#ff4c83",
-    kind: "film",
+  "Who Supports Culture?": {
+    intro: "Kulturförderung ist in Europa nicht überall gleich organisiert. Welche Rolle spielen die einzelnen Mitgliedstaaten – und warum gibt es so unterschiedliche Modelle?",
+    accent: "#f6d65b",
     sections: [
-      ["DAS PROBLEM", "US-amerikanische Produktionen sind international sehr präsent. Europäische Filme müssen sich in einem stark umkämpften Markt behaupten."],
-      ["DIE AKTEURE", "Filmproduktionen, Verleihe, Kinos, nationale Förderinstitutionen und internationale Studios."],
-      ["DIE EU", "Mit Creative Europe MEDIA unterstützt die EU unter anderem die Entwicklung, Verbreitung und internationale Zusammenarbeit europäischer Filme."],
-      ["DIE DEBATTE", "Wie viel Förderung ist sinnvoll? Und wie kann europäisches Kino sichtbar bleiben, ohne die künstlerische Freiheit einzuschränken?"]
-    ]
-  },
-
-  "The 30% Rule": {
-    intro: "Stell dir vor, du öffnest einen Streamingdienst. Wie viel davon muss eigentlich aus Europa kommen?",
-    accent: "#5ce5e6",
-    kind: "quota",
-    sections: [
-      ["DIE REGEL", "Audiovisuelle On-Demand-Dienste müssen mindestens 30 % europäische Werke in ihren Katalogen anbieten."],
-      ["DAS ZIEL", "Europäische Produktionen sollen neben internationalen Inhalten Platz finden und für das Publikum zugänglich sein."],
-      ["DIE UMSETZUNG", "Die Mitgliedstaaten setzen die EU-Richtlinie in nationales Recht um. Unter bestimmten Bedingungen können sie auch finanzielle Beiträge von Plattformen verlangen."],
-      ["DIE DEBATTE", "Reicht es, europäische Filme im Katalog zu haben? Oder müssen sie auch auf der Startseite und in Empfehlungen sichtbar sein?"]
+      ["DIE GRUNDIDEE", "Die Mitgliedstaaten haben eigene Kultur- und Fördersysteme. Sie entscheiden beispielsweise, welche nationalen Programme und Institutionen sie unterstützen."],
+      ["UNTERSCHIEDLICHE MODELLE", "Förderung kann unter anderem durch staatliche Filmförderfonds, Kulturministerien, regionale Einrichtungen oder öffentliche Kulturinstitutionen erfolgen."],
+      ["DIE EUROPÄISCHE EBENE", "Die EU kann nationale Kulturpolitik ergänzen und grenzüberschreitende Projekte unterstützen. Sie ersetzt aber nicht die Kulturpolitik der Mitgliedstaaten."],
+      ["DIE FRAGE", "Sollten alle europäischen Länder ähnlich viel in Kultur investieren – oder sind unterschiedliche Fördermodelle sinnvoll?"]
     ]
   },
 
@@ -100,10 +67,22 @@ const episodes = {
     accent: "#b99aff",
     kind: "music",
     sections: [
-      ["DAS PROBLEM", "Streaming-Einnahmen werden über Lizenz- und Vergütungsmodelle verteilt. Einen einheitlichen festen Betrag pro Stream gibt es nicht."],
-      ["DIE AKTEURE", "Musiker*innen, Labels, Musikverlage, Verwertungsgesellschaften und Streamingplattformen."],
-      ["DIE EU", "Die EU setzt Regeln für Urheberrecht und Transparenz. Auch die faire Vergütung von Kreativen ist Gegenstand politischer Diskussionen."],
-      ["DIE DEBATTE", "Wie lässt sich sicherstellen, dass Künstler*innen fair an den Einnahmen beteiligt werden?"]
+      ["DAS GESCHÄFTSMODELL", "Streamingdienste erzielen Einnahmen unter anderem durch Abos und Werbung. Ein Teil davon fließt über Lizenzvereinbarungen an Rechteinhaber."],
+      ["DIE AKTEURE", "Musiker*innen, Labels, Musikverlage, Verwertungsgesellschaften und Streamingplattformen sind an der Verteilung beteiligt."],
+      ["DIE VERGÜTUNG", "Einen einheitlichen festen Betrag pro Stream, der direkt bei allen Künstler*innen ankommt, gibt es nicht. Verträge und Rechte spielen eine wichtige Rolle."],
+      ["DIE DEBATTE", "Wie kann eine faire und transparente Vergütung für Musikschaffende aussehen?"]
+    ]
+  },
+
+  "Hollywood vs. Europe": {
+    intro: "Zwei Filmwelten, ein Kinomarkt. Wie behauptet sich das europäische Kino gegen die internationale Konkurrenz?",
+    accent: "#ff4c83",
+    kind: "film",
+    sections: [
+      ["DAS UNGLEICHE SPIEL", "US-amerikanische Produktionen sind international sehr präsent. Europäische Filme konkurrieren mit großen internationalen Studios und Vertriebsstrukturen."],
+      ["DIE EUROPÄISCHE FILMLANDSCHAFT", "Europa hat viele unterschiedliche Filmkulturen, Sprachen und Produktionsmärkte. Das schafft Vielfalt, macht internationale Verbreitung aber auch anspruchsvoll."],
+      ["DIE EU", "Mit Creative Europe MEDIA unterstützt die EU unter anderem die Entwicklung, Verbreitung und internationale Zusammenarbeit europäischer Filme."],
+      ["DIE DEBATTE", "Wie kann europäisches Kino sichtbarer werden, ohne dass künstlerische Vielfalt verloren geht?"]
     ]
   },
 
@@ -114,17 +93,55 @@ const episodes = {
     sections: [
       ["DAS ZIEL", "Die europäische Film- und audiovisuelle Branche stärken und grenzüberschreitende Zusammenarbeit ermöglichen."],
       ["DIE FÖRDERUNG", "Unterstützt werden unter anderem Entwicklung, Verleih, Festivals, Netzwerke, Weiterbildung und internationale Kooperation."],
-      ["DIE EU", "MEDIA ist Teil des Förderprogramms Creative Europe 2021–2027."],
+      ["DIE EU", "MEDIA ist der audiovisuelle Bereich des Förderprogramms Creative Europe 2021–2027."],
       ["DIE DEBATTE", "Wie werden Fördermittel verteilt? Erreichen sie auch kleinere Produktionsfirmen und Länder mit kleineren Märkten?"]
+    ]
+  },
+
+  "The European Commission": {
+    intro: "Die Europäische Kommission ist ein zentrales Organ der EU. Doch welche Rolle spielt sie bei Kulturförderung und europäischen Förderprogrammen?",
+    accent: "#5ce5e6",
+    sections: [
+      ["DIE AUFGABE", "Die Kommission schlägt neue EU-Rechtsakte vor und achtet darauf, dass beschlossene EU-Regeln umgesetzt werden."],
+      ["BEI DER FÖRDERUNG", "Sie verwaltet EU-Förderprogramme wie Creative Europe und setzt die dafür beschlossenen Programme und Budgets um."],
+      ["ZUSAMMENSPIEL", "Bei vielen Gesetzesvorhaben beraten und entscheiden das Europäische Parlament und der Rat der EU gemeinsam mit."],
+      ["DIE FRAGE", "Wie viel Einfluss sollte die Kommission auf die europäische Kultur- und Medienlandschaft haben?"]
+    ]
+  },
+
+  "The European Parliament": {
+    intro: "Das Europäische Parlament vertritt die Bürgerinnen und Bürger der EU. Es ist an vielen Entscheidungen über Gesetze und den EU-Haushalt beteiligt.",
+    accent: "#b99aff",
+    sections: [
+      ["WER SITZT IM PARLAMENT?", "Die Abgeordneten werden alle fünf Jahre direkt von den Bürgerinnen und Bürgern der EU gewählt."],
+      ["DIE GESETZGEBUNG", "Bei vielen EU-Gesetzen entscheidet das Parlament gemeinsam mit dem Rat der EU. Es kann Vorschläge beraten, verändern und annehmen oder ablehnen."],
+      ["DER HAUSHALT", "Das Parlament wirkt gemeinsam mit dem Rat an der Verabschiedung des EU-Haushalts mit."],
+      ["DIE FRAGE", "Wie können die Interessen von Kultur- und Medienschaffenden in die europäische Politik eingebracht werden?"]
+    ]
+  },
+
+  "The Council of the EU": {
+    intro: "Im Rat der Europäischen Union treffen sich Ministerinnen und Minister der Mitgliedstaaten. Hier bringen die nationalen Regierungen ihre Interessen ein.",
+    accent: "#f6d65b",
+    sections: [
+      ["WER IST DER RAT?", "Im Rat sitzen je nach Thema die zuständigen Ministerinnen und Minister aller EU-Mitgliedstaaten."],
+      ["DIE GESETZGEBUNG", "Gemeinsam mit dem Europäischen Parlament beschließt der Rat in vielen Bereichen EU-Rechtsakte."],
+      ["KULTURPOLITIK", "Die Mitgliedstaaten behalten in der Kulturpolitik eine wichtige Rolle. Die EU unterstützt und ergänzt ihre Maßnahmen."],
+      ["DIE FRAGE", "Wie lassen sich die unterschiedlichen Interessen von 27 Mitgliedstaaten zusammenbringen?"]
     ]
   }
 };
 
 function renderShelves() {
   const container = document.getElementById("shelves");
+  if (!container) {
+    console.error("Das Element #shelves wurde in der HTML nicht gefunden.");
+    return;
+  }
+
   container.innerHTML = "";
 
-  shelvesData.forEach(shelf => {
+  shelvesData.forEach((shelf, index) => {
     const section = document.createElement("section");
     section.className = "shelf";
 
@@ -142,6 +159,7 @@ function renderShelves() {
       const poster = document.createElement("button");
       poster.className = "poster";
       poster.style.setProperty("--poster-accent", accent);
+      poster.setAttribute("aria-label", `Episode öffnen: ${title}`);
 
       poster.innerHTML = `
         <div class="poster-art">
@@ -156,7 +174,10 @@ function renderShelves() {
         </div>
       `;
 
-      poster.addEventListener("click", () => openEpisode(title, accent, tag, subtitle));
+      poster.addEventListener("click", () => {
+        openEpisode(title, accent, tag, subtitle, shelf.name);
+      });
+
       track.appendChild(poster);
     });
 
@@ -167,7 +188,7 @@ function renderShelves() {
 }
 
 function scrollToCatalogue() {
-  document.getElementById("catalogue").scrollIntoView({ behavior: "smooth" });
+  document.getElementById("catalogue")?.scrollIntoView({ behavior: "smooth" });
 }
 
 function showHome() {
@@ -184,53 +205,21 @@ function openTopic(topicName) {
   }
 }
 
-function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", subtitle = "") {
+function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", subtitle = "", category = "") {
   const data = episodes[title] || {
-    intro: subtitle
-      ? `${subtitle} Entdecke, welche Bedeutung dieses Thema für die europäische Kultur- und Kreativwirtschaft hat.`
-      : "Hier beginnt eine weitere Episode deiner EUROPAFLIX-Entdeckungsreise.",
+    intro: subtitle || "Entdecke, welche Bedeutung dieses Thema für Europas Kultur- und Kreativwirtschaft hat.",
     accent,
-    kind: "standard",
     sections: [
-      ["DAS PROBLEM", "[PLATZHALTER: Was ist die konkrete Herausforderung?]"],
-      ["DIE AKTEURE", "[PLATZHALTER: Welche Länder, Unternehmen oder Interessengruppen spielen eine Rolle?]"],
-      ["DIE EU", "[PLATZHALTER: Was machen Kommission, Parlament und Rat? Gibt es konkrete Initiativen?]"],
-      ["DIE DEBATTE", "[PLATZHALTER: Wer unterstützt oder kritisiert die Maßnahmen – und warum?]"]
+      ["DAS THEMA", "Hier wird das konkrete Thema dieser Episode erklärt."],
+      ["DIE AKTEURE", "Hier werden die beteiligten Länder, Institutionen und Interessengruppen vorgestellt."],
+      ["DIE EUROPÄISCHE EBENE", "Hier wird erklärt, welche Rolle die EU bei diesem Thema spielt."],
+      ["DIE DEBATTE", "Hier werden unterschiedliche Perspektiven und offene Fragen dargestellt."]
     ]
   };
 
-  document.getElementById("home").classList.add("hidden");
-  const detail = document.getElementById("detail");
-  detail.classList.remove("hidden");
-
   let visual = "";
 
-  if (data.kind === "quota") {
-    visual = `
-      <section class="episode-visual">
-        <div class="visual-heading">
-          <span>DER STREAMING-KATALOG</span>
-          <strong>30 % EUROPEAN WORKS</strong>
-        </div>
-        <div class="quota-grid">
-          ${Array.from({ length: 10 }, (_, i) =>
-            `<div class="quota-tile ${i < 3 ? "european" : ""}">
-              ${i < 3 ? "★" : "▶"}
-            </div>`
-          ).join("")}
-        </div>
-        <p class="visual-caption">Schematische Darstellung: 3 von 10 Kacheln entsprechen 30 %. Die Quote bezieht sich auf Werke im Katalog – nicht auf die Wiedergabezeit.</p>
-      </section>
-      <section class="episode-interaction">
-        <h3>ABER WAS BEDEUTET SICHTBARKEIT?</h3>
-        <p>Ein Film kann im Katalog vorhanden sein und trotzdem schwer zu finden sein.</p>
-        <button class="reveal-button" onclick="revealFact(this)">Warum gibt es zusätzlich eine Sichtbarkeitsregel?</button>
-        <div class="reveal-answer hidden">
-          Die Richtlinie verlangt auch eine angemessene Herausstellung europäischer Werke. Es geht also nicht nur darum, dass sie irgendwo im Katalog liegen.
-        </div>
-      </section>
-    `;
-  } else if (data.kind === "film") {
+  if (data.kind === "film") {
     visual = `
       <section class="episode-visual">
         <div class="visual-heading">
@@ -242,27 +231,19 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
             <div class="comparison-symbol">★</div>
             <h3>HOLLYWOOD</h3>
             <p>Internationale Studios</p>
-            <strong>[ZAHL EINFÜGEN]</strong>
-            <small>Marktanteil / Bezugsjahr</small>
+            <strong>GLOBAL</strong>
+            <small>Internationale Reichweite</small>
           </div>
           <div class="comparison-vs">VS.</div>
           <div class="comparison-side europe">
             <div class="comparison-symbol">✦</div>
             <h3>EUROPE</h3>
-            <p>Europäische Produktionen</p>
-            <strong>[ZAHL EINFÜGEN]</strong>
-            <small>Marktanteil / Bezugsjahr</small>
+            <p>Viele Filmkulturen</p>
+            <strong>VIELFALT</strong>
+            <small>Viele Sprachen und Märkte</small>
           </div>
         </div>
-        <p class="visual-caption">Hier später vergleichbare Marktanteile mit Quelle und Jahr einsetzen.</p>
-      </section>
-      <section class="episode-interaction">
-        <h3>WARUM IST DAS WICHTIG?</h3>
-        <p>Marktanteile zeigen, welche Filme im Kino besonders präsent sind. Sie sagen aber nicht allein etwas über Qualität oder kulturelle Bedeutung aus.</p>
-        <button class="reveal-button" onclick="revealFact(this)">Was kann die EU dagegen tun?</button>
-        <div class="reveal-answer hidden">
-          Die EU kann beispielsweise über Creative Europe MEDIA die Entwicklung, Verbreitung und Zusammenarbeit europäischer Filmproduktionen unterstützen.
-        </div>
+        <p class="visual-caption">Die Grafik stellt unterschiedliche Strukturen gegenüber – sie ist kein zahlenbasierter Marktvergleich.</p>
       </section>
     `;
   } else if (data.kind === "music") {
@@ -282,14 +263,6 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
           <div class="flow-step"><span>4</span><strong>KREATIV</strong><small>Künstler*innen</small></div>
         </div>
         <p class="visual-caption">Vereinfachtes Modell. Die tatsächliche Verteilung hängt von Verträgen und Rechteketten ab.</p>
-      </section>
-      <section class="episode-interaction">
-        <h3>IST EIN STREAM IMMER GLEICH VIEL WERT?</h3>
-        <p>Nein. Es gibt keinen allgemein gültigen festen Betrag, der für jeden Stream direkt an die Künstler*innen ausgezahlt wird.</p>
-        <button class="reveal-button" onclick="revealFact(this)">Warum ist das so?</button>
-        <div class="reveal-answer hidden">
-          Einnahmen werden nach verschiedenen Modellen und Verträgen verteilt. Entscheidend ist unter anderem, wer welche Rechte an der Aufnahme und am Song besitzt.
-        </div>
       </section>
     `;
   } else if (data.kind === "funding") {
@@ -332,9 +305,12 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
     </article>
   `).join("");
 
+  document.getElementById("home").classList.add("hidden");
+  document.getElementById("detail").classList.remove("hidden");
+
   document.getElementById("detail-content").innerHTML = `
     <div class="episode-hero" style="--episode-accent: ${data.accent || accent}">
-      <div class="episode-label">${tag}</div>
+      <div class="episode-label">${category || tag}</div>
       <h1>${title}</h1>
       <p>${data.intro}</p>
       <div class="episode-meta">EUROPAFLIX ORIGINAL <span>•</span> INTERAKTIVE EPISODE</div>
