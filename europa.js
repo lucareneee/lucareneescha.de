@@ -1,4 +1,3 @@
-
 /*
   EUROPAFLIX — THE EUROPEAN FILM COLLECTION
 
@@ -107,6 +106,7 @@ const episodes = {
     intro: "Ein Film braucht mehr als eine gute Idee. Drehbücher müssen entwickelt, Produktionen finanziert und Filme anschließend verbreitet werden. Mit Creative Europe MEDIA unterstützt die EU die europäische Film- und audiovisuelle Branche entlang dieser Wertschöpfungskette.",
     accent: "#c99aff",
     kind: "funding",
+    video: "HuBNDoNOb6g",
     sections: [
       [
         "2.1 — WAS IST CREATIVE EUROPE?",
@@ -638,6 +638,21 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
     `;
   }
 
+  const video = data.video
+    ? `
+      <section class="episode-video">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/${data.video}"
+            title="Video zu ${title}"
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        </div>
+      </section>
+    `
+    : "";
+
   const sections = data.sections.map((section, index) => `
     <article class="episode-card">
       <span>${String(index + 1).padStart(2, "0")}</span>
@@ -655,7 +670,7 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
           ${data.sources.map(source => `
             <li>
               <a href="${source.url}" target="_blank" rel="noopener noreferrer">
-                ${source.label} 
+                ${source.label}
               </a>
             </li>
           `).join("")}
@@ -674,6 +689,8 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
       <p>${data.intro}</p>
       <div class="episode-meta">EUROPAFLIX ORIGINAL <span>•</span> INTERAKTIVE EPISODE</div>
     </div>
+
+    ${video}
 
     ${visual}
 
@@ -817,6 +834,8 @@ function chooseChallenge(choice, button) {
 // --------------------------------------------------
 
 renderShelves();
+
+// Navigationslinks funktionieren auch aus der Detailansicht
 document.querySelectorAll(".navbar nav a").forEach(link => {
   link.addEventListener("click", e => {
     e.preventDefault();
