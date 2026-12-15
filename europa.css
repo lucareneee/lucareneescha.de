@@ -1090,6 +1090,10 @@ footer p span { margin-left: 12px; color: #77727e; }
 }
 
 @media (max-width: 650px) {
+  .quota-visual { flex-direction: column; text-align: center; }
+  .coproduction-visual { flex-direction: column; }
+  .copro-country { width: 100%; }
+  .evaluation-grid { grid-template-columns: 1fr; }
   .episode-hero { padding: 30px 23px; }
   .episode-visual { padding: 20px 15px; }
   .quota-grid { gap: 5px; }
