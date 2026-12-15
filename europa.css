@@ -773,6 +773,135 @@ footer p span { margin-left: 12px; color: #8a8592; }
   font-size: 13px;
 }
 
+/* Balken: Kinobesuche */
+
+.share-bar {
+  display: flex;
+  height: 38px;
+  margin-top: 22px;
+  border-radius: 6px;
+  overflow: hidden;
+  font: 700 12px 'Space Grotesk';
+}
+
+.share-bar > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #17111b;
+  white-space: nowrap;
+}
+
+.share-us { background: #ff709a; }
+.share-eu { background: var(--cyan); }
+.share-rest { background: #55505e; }
+
+/* 30%-Regel: Katalog-Kacheln */
+
+.quota-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.quota-tile {
+  aspect-ratio: 1.5;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff22;
+  border-radius: 5px;
+  background: #292633;
+  font: 800 16px 'Space Grotesk';
+}
+
+.quota-tile.european {
+  color: #091516;
+  background: var(--cyan);
+  box-shadow: 0 0 18px #5ce5e633;
+}
+
+/* Gesetzgebung */
+
+.law-flow {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+}
+
+.law-step {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 10px;
+  text-align: center;
+  border: 1px solid #ffffff25;
+  background: #ffffff09;
+  border-radius: 6px;
+}
+
+.law-step span {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: var(--cyan);
+  color: #091516;
+  font-weight: 800;
+}
+
+.law-step strong {
+  display: block;
+  font-size: 12px;
+  color: #bff5f5;
+}
+
+.law-step small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 7px;
+  line-height: 1.4;
+}
+
+.law-arrow {
+  display: flex;
+  align-items: center;
+  color: var(--cyan);
+}
+
+/* Förderebenen */
+
+.levels {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.level {
+  padding: 18px 22px;
+  border-radius: 7px;
+  border: 1px solid #ffffff22;
+}
+
+.level strong {
+  display: block;
+  font: 700 14px 'Space Grotesk';
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.level small { color: var(--muted); font-size: 12px; }
+
+.level-eu { background: #f6d65b18; margin: 0 20%; }
+.level-eu strong { color: var(--yellow); }
+.level-state { background: #5ce5e614; margin: 0 10%; }
+.level-state strong { color: var(--cyan); }
+.level-local { background: #ff4c8314; }
+.level-local strong { color: #ff709a; }
+
 /* Musik: Geldfluss */
 
 .money-flow {
@@ -1035,6 +1164,11 @@ footer p span { margin-left: 12px; color: #8a8592; }
   .coproduction-visual { flex-direction: column; }
   .copro-country { width: 100%; }
   .evaluation-grid { grid-template-columns: 1fr; }
+  .law-flow { flex-direction: column; }
+  .law-arrow { justify-content: center; transform: rotate(90deg); }
+  .level-eu, .level-state { margin: 0; }
+  .quota-grid { gap: 5px; }
+  .share-bar { font-size: 10px; }
   .episode-cards { grid-template-columns: 1fr; }
   .challenge-options { grid-template-columns: 1fr; }
 }
