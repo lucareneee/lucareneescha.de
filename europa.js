@@ -655,7 +655,7 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
           ${data.sources.map(source => `
             <li>
               <a href="${source.url}" target="_blank" rel="noopener noreferrer">
-                ${source.label} ↗
+                ${source.label} 
               </a>
             </li>
           `).join("")}
