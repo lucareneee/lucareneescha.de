@@ -1173,6 +1173,57 @@ footer p span { margin-left: 12px; color: #8a8592; }
   .challenge-options { grid-template-columns: 1fr; }
 }
 
+
+/* =================================
+   WEITERBLÄTTERN
+================================= */
+
+.episode-nav-btn {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9;
+  width: 48px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  padding: 0 0 4px;
+  color: white;
+  background: rgba(21, 21, 29, .85);
+  border: 1px solid #ffffff30;
+  border-radius: 8px;
+  font: 400 40px/1 'Space Grotesk', sans-serif;
+  backdrop-filter: blur(6px);
+  transition: background .2s, border-color .2s, color .2s;
+}
+
+.nav-prev { left: 1.5%; }
+.nav-next { right: 1.5%; }
+
+.episode-nav-btn:hover {
+  color: var(--pink);
+  border-color: var(--pink);
+  background: rgba(40, 20, 36, .92);
+}
+
+.episode-nav-btn:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .episode-nav-btn {
+    top: auto;
+    bottom: 16px;
+    transform: none;
+    width: 52px;
+    height: 52px;
+    font-size: 34px;
+  }
+  .nav-prev { left: 14px; }
+  .nav-next { right: 14px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
