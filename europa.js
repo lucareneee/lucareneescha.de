@@ -323,6 +323,7 @@ const episodes = {
   "Who Supports Culture?": {
     intro: "Kulturförderung ist in Europa nicht überall gleich organisiert. Welche Rolle spielen die einzelnen Mitgliedstaaten – und warum gibt es so unterschiedliche Modelle?",
     accent: "#f6d65b",
+    kind: "levels",
     sections: [
       ["DIE GRUNDIDEE", "Die Mitgliedstaaten haben eigene Kultur- und Fördersysteme. Sie entscheiden beispielsweise, welche nationalen Programme und Institutionen sie unterstützen."],
       ["UNTERSCHIEDLICHE MODELLE", "Förderung kann unter anderem durch staatliche Filmförderfonds, Kulturministerien, regionale Einrichtungen oder öffentliche Kulturinstitutionen erfolgen."],
@@ -346,6 +347,7 @@ const episodes = {
   "The European Commission": {
     intro: "Die Europäische Kommission ist ein zentrales Organ der EU. Doch welche Rolle spielt sie bei Kulturförderung und europäischen Förderprogrammen?",
     accent: "#5ce5e6",
+    kind: "legislation",
     sections: [
       ["DIE AUFGABE", "Die Kommission schlägt neue EU-Rechtsakte vor und achtet darauf, dass beschlossene EU-Regeln umgesetzt werden."],
       ["BEI DER FÖRDERUNG", "Sie verwaltet EU-Förderprogramme wie Creative Europe und setzt die dafür beschlossenen Programme und Budgets um."],
@@ -357,6 +359,7 @@ const episodes = {
   "The European Parliament": {
     intro: "Das Europäische Parlament vertritt die Bürgerinnen und Bürger der EU. Es ist an vielen Entscheidungen über Gesetze und den EU-Haushalt beteiligt.",
     accent: "#b99aff",
+    kind: "legislation",
     sections: [
       ["WER SITZT IM PARLAMENT?", "Die Abgeordneten werden alle fünf Jahre direkt von den Bürgerinnen und Bürgern der EU gewählt."],
       ["DIE GESETZGEBUNG", "Bei vielen EU-Gesetzen entscheidet das Parlament gemeinsam mit dem Rat der EU. Es kann Vorschläge beraten, verändern und annehmen oder ablehnen."],
@@ -368,11 +371,34 @@ const episodes = {
   "The Council of the EU": {
     intro: "Im Rat der Europäischen Union treffen sich Ministerinnen und Minister der Mitgliedstaaten. Hier bringen die nationalen Regierungen ihre Interessen ein.",
     accent: "#f6d65b",
+    kind: "legislation",
     sections: [
       ["WER IST DER RAT?", "Im Rat sitzen je nach Thema die zuständigen Ministerinnen und Minister aller EU-Mitgliedstaaten."],
       ["DIE GESETZGEBUNG", "Gemeinsam mit dem Europäischen Parlament beschließt der Rat in vielen Bereichen EU-Rechtsakte."],
       ["KULTURPOLITIK", "Die Mitgliedstaaten behalten in der Kulturpolitik eine wichtige Rolle. Die EU unterstützt und ergänzt ihre Maßnahmen."],
       ["DIE FRAGE", "Wie lassen sich die unterschiedlichen Interessen von 27 Mitgliedstaaten zusammenbringen?"]
+    ]
+  },
+
+  "Who Makes the Rules?": {
+    intro: "EU-Gesetze entstehen nicht an einem einzigen Ort. Drei Institutionen arbeiten zusammen – und jede hat eine andere Rolle.",
+    accent: "#ff4c83",
+    kind: "legislation",
+    sections: [
+      ["DER VORSCHLAG", "Nur die Europäische Kommission kann einen Gesetzentwurf vorlegen. Anstöße können aber auch vom Parlament, vom Rat oder von Bürger*innen kommen."],
+      ["DIE BERATUNG", "Das Europäische Parlament und der Rat der EU prüfen den Vorschlag und können Änderungen vorschlagen."],
+      ["DER BESCHLUSS", "Einigen sich Parlament und Rat auf einen gemeinsamen Text, wird der Vorschlag zu EU-Recht und im Amtsblatt der EU veröffentlicht."],
+      ["DIE UMSETZUNG", "Je nach Rechtsakt gilt ein Gesetz direkt in allen Mitgliedstaaten oder muss in nationales Recht übertragen werden. Kommission und Gerichtshof achten auf die richtige Anwendung."]
+    ],
+    sources: [
+      {
+        label: "Europäische Union — How EU policy is decided",
+        url: "https://european-union.europa.eu/institutions-law-budget/law/how-eu-policy-decided_en"
+      },
+      {
+        label: "Europäische Union — How EU law is made",
+        url: "https://europa.eu/stories/how-EU-law-is-made/"
+      }
     ]
   }
 };
@@ -508,6 +534,11 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
             <small>der Kinobesuche 2024</small>
           </div>
         </div>
+        <div class="share-bar" aria-hidden="true">
+          <div class="share-us" style="width:63%">US 63 %</div>
+          <div class="share-eu" style="width:33%">EU 33 %</div>
+          <div class="share-rest" style="width:4%"></div>
+        </div>
         <p class="visual-caption">Anteile an den Kinobesuchen in Europa 2024. Quelle: European Audiovisual Observatory. Die übrigen Marktanteile entfallen auf andere Produktionen beziehungsweise Kategorien.</p>
       </section>
     `;
@@ -547,7 +578,10 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
             <small>Zusätzlich müssen europäische Werke angemessen hervorgehoben werden.</small>
           </div>
         </div>
-        <p class="visual-caption">Grundlage: Artikel 13 der Richtlinie über audiovisuelle Mediendienste (AVMSD).</p>
+        <div class="quota-grid" aria-hidden="true">
+          ${Array.from({ length: 10 }, (_, i) => `<div class="quota-tile ${i < 3 ? "european" : ""}">${i < 3 ? "EU" : ""}</div>`).join("")}
+        </div>
+        <p class="visual-caption">Beispiel: 3 von 10 Titeln im Katalog sind europäische Werke (30 %). Grundlage: Artikel 13 der Richtlinie über audiovisuelle Mediendienste (AVMSD).</p>
       </section>
     `;
   }
@@ -618,6 +652,44 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
           <div class="flow-step"><span>4</span><strong>KREATIV</strong><small>Künstler*innen</small></div>
         </div>
         <p class="visual-caption">Vereinfachtes Modell. Die tatsächliche Verteilung hängt von Verträgen und Rechteketten ab.</p>
+      </section>
+    `;
+  }
+
+  if (data.kind === "legislation") {
+    visual = `
+      <section class="episode-visual">
+        <div class="visual-heading">
+          <span>VOM VORSCHLAG ZUM GESETZ</span>
+          <strong>SO ENTSTEHT EU-RECHT</strong>
+        </div>
+        <div class="law-flow">
+          <div class="law-step"><span>1</span><strong>KOMMISSION</strong><small>macht den Vorschlag</small></div>
+          <div class="law-arrow">→</div>
+          <div class="law-step"><span>2</span><strong>PARLAMENT + RAT</strong><small>beraten und ändern gemeinsam</small></div>
+          <div class="law-arrow">→</div>
+          <div class="law-step"><span>3</span><strong>GESETZ</strong><small>gemeinsamer Text wird beschlossen</small></div>
+          <div class="law-arrow">→</div>
+          <div class="law-step"><span>4</span><strong>UMSETZUNG</strong><small>Mitgliedstaaten wenden es an</small></div>
+        </div>
+        <p class="visual-caption">Vereinfachte Darstellung des ordentlichen Gesetzgebungsverfahrens. Es gibt auch Sonderverfahren.</p>
+      </section>
+    `;
+  }
+
+  if (data.kind === "levels") {
+    visual = `
+      <section class="episode-visual">
+        <div class="visual-heading">
+          <span>WER FÖRDERT KULTUR?</span>
+          <strong>DREI EBENEN</strong>
+        </div>
+        <div class="levels">
+          <div class="level level-eu"><strong>EU</strong><small>ergänzt und unterstützt, z. B. mit Creative Europe</small></div>
+          <div class="level level-state"><strong>MITGLIEDSTAATEN</strong><small>haben eigene Kultur- und Fördersysteme</small></div>
+          <div class="level level-local"><strong>REGIONEN &amp; INSTITUTIONEN</strong><small>Förderfonds, Ministerien, öffentliche Einrichtungen</small></div>
+        </div>
+        <p class="visual-caption">Die EU ersetzt die Kulturpolitik der Mitgliedstaaten nicht, sie ergänzt sie.</p>
       </section>
     `;
   }
