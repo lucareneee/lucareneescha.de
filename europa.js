@@ -817,3 +817,11 @@ function chooseChallenge(choice, button) {
 // --------------------------------------------------
 
 renderShelves();
+document.querySelectorAll(".navbar nav a").forEach(link => {
+  link.addEventListener("click", e => {
+    e.preventDefault();
+    showHome();
+    const target = document.querySelector(link.getAttribute("href"));
+    setTimeout(() => target?.scrollIntoView({ behavior: "smooth" }), 60);
+  });
+});
