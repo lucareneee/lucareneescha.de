@@ -215,6 +215,7 @@ const episodes = {
     intro: "Ein Film aus Deutschland, Frankreich und Polen? Internationale Koproduktionen bringen europäische Filmschaffende zusammen. Sie teilen Kosten, Wissen und kreative Ideen – und eröffnen Filmen neue Wege zu einem internationalen Publikum.",
     accent: "#ffad5c",
     kind: "coproduction",
+    video: "HuBNDoNOb6g",
     sections: [
       [
         "4.1 — WARUM SIND KOPRODUKTIONEN WICHTIG?",
@@ -348,6 +349,7 @@ const episodes = {
     intro: "Die Europäische Kommission ist ein zentrales Organ der EU. Doch welche Rolle spielt sie bei Kulturförderung und europäischen Förderprogrammen?",
     accent: "#5ce5e6",
     kind: "legislation",
+    video: "4sJ2gYPsrAI",
     sections: [
       ["DIE AUFGABE", "Die Kommission schlägt neue EU-Rechtsakte vor und achtet darauf, dass beschlossene EU-Regeln umgesetzt werden."],
       ["BEI DER FÖRDERUNG", "Sie verwaltet EU-Förderprogramme wie Creative Europe und setzt die dafür beschlossenen Programme und Budgets um."],
@@ -360,6 +362,7 @@ const episodes = {
     intro: "Das Europäische Parlament vertritt die Bürgerinnen und Bürger der EU. Es ist an vielen Entscheidungen über Gesetze und den EU-Haushalt beteiligt.",
     accent: "#b99aff",
     kind: "legislation",
+    video: "4sJ2gYPsrAI",
     sections: [
       ["WER SITZT IM PARLAMENT?", "Die Abgeordneten werden alle fünf Jahre direkt von den Bürgerinnen und Bürgern der EU gewählt."],
       ["DIE GESETZGEBUNG", "Bei vielen EU-Gesetzen entscheidet das Parlament gemeinsam mit dem Rat der EU. Es kann Vorschläge beraten, verändern und annehmen oder ablehnen."],
@@ -372,6 +375,7 @@ const episodes = {
     intro: "Im Rat der Europäischen Union treffen sich Ministerinnen und Minister der Mitgliedstaaten. Hier bringen die nationalen Regierungen ihre Interessen ein.",
     accent: "#f6d65b",
     kind: "legislation",
+    video: "4sJ2gYPsrAI",
     sections: [
       ["WER IST DER RAT?", "Im Rat sitzen je nach Thema die zuständigen Ministerinnen und Minister aller EU-Mitgliedstaaten."],
       ["DIE GESETZGEBUNG", "Gemeinsam mit dem Europäischen Parlament beschließt der Rat in vielen Bereichen EU-Rechtsakte."],
@@ -384,6 +388,7 @@ const episodes = {
     intro: "EU-Gesetze entstehen nicht an einem einzigen Ort. Drei Institutionen arbeiten zusammen – und jede hat eine andere Rolle.",
     accent: "#ff4c83",
     kind: "legislation",
+    video: "4sJ2gYPsrAI",
     sections: [
       ["DER VORSCHLAG", "Nur die Europäische Kommission kann einen Gesetzentwurf vorlegen. Anstöße können aber auch vom Parlament, vom Rat oder von Bürger*innen kommen."],
       ["DIE BERATUNG", "Das Europäische Parlament und der Rat der EU prüfen den Vorschlag und können Änderungen vorschlagen."],
@@ -803,6 +808,17 @@ function openIntro() {
       <h1>THE SHOW IS EUROPE.</h1>
       <p>Film, Musik und Medien in Europa – wie schützt und fördert die EU die europäische Kultur und Kreativwirtschaft?</p>
     </div>
+
+    <section class="episode-video">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/VcFUBZ9PJ5A"
+          title="Einführungsvideo"
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </section>
 
     <div class="episode-section-heading">
       <div class="eyebrow">DIE IDEE</div>
