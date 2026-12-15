@@ -471,6 +471,68 @@ function renderShelves() {
 
 
 // --------------------------------------------------
+// WEITERBLÄTTERN ZWISCHEN THEMEN
+// --------------------------------------------------
+
+const allEpisodes = shelvesData.flatMap(shelf =>
+  shelf.items.map(([title, subtitle, tag, accent]) => ({
+    title, subtitle, tag, accent, category: shelf.name
+  }))
+);
+
+let currentEpisodeIndex = -1;
+
+function updateEpisodeNav(show) {
+  const nav = document.getElementById("episode-nav");
+  if (!nav) return;
+
+  nav.classList.toggle("hidden", !show);
+  if (!show) return;
+
+  const total = allEpisodes.length;
+  const prev = allEpisodes[(currentEpisodeIndex - 1 + total) % total];
+  const next = allEpisodes[(currentEpisodeIndex + 1) % total];
+
+  const prevBtn = nav.querySelector(".nav-prev");
+  const nextBtn = nav.querySelector(".nav-next");
+  prevBtn.title = "Zurück: " + prev.title;
+  prevBtn.setAttribute("aria-label", "Vorheriges Thema: " + prev.title);
+  nextBtn.title = "Weiter: " + next.title;
+  nextBtn.setAttribute("aria-label", "Nächstes Thema: " + next.title);
+}
+
+function goEpisode(step) {
+  if (currentEpisodeIndex < 0) return;
+  const total = allEpisodes.length;
+  const target = allEpisodes[(currentEpisodeIndex + step + total) % total];
+  openEpisode(target.title, target.accent, target.tag, target.subtitle, target.category);
+}
+
+function buildEpisodeNav() {
+  const detail = document.getElementById("detail");
+  if (!detail || document.getElementById("episode-nav")) return;
+
+  const nav = document.createElement("div");
+  nav.id = "episode-nav";
+  nav.className = "episode-nav hidden";
+  nav.innerHTML = `
+    <button class="episode-nav-btn nav-prev" type="button">‹</button>
+    <button class="episode-nav-btn nav-next" type="button">›</button>
+  `;
+  nav.querySelector(".nav-prev").addEventListener("click", () => goEpisode(-1));
+  nav.querySelector(".nav-next").addEventListener("click", () => goEpisode(1));
+  detail.appendChild(nav);
+}
+
+document.addEventListener("keydown", e => {
+  const detail = document.getElementById("detail");
+  if (!detail || detail.classList.contains("hidden") || currentEpisodeIndex < 0) return;
+  if (e.key === "ArrowRight") goEpisode(1);
+  if (e.key === "ArrowLeft") goEpisode(-1);
+});
+
+
+// --------------------------------------------------
 // NAVIGATION
 // --------------------------------------------------
 
@@ -790,6 +852,9 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
     </div>
   `;
 
+  currentEpisodeIndex = allEpisodes.findIndex(e => e.title === title);
+  updateEpisodeNav(currentEpisodeIndex !== -1);
+
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -853,6 +918,9 @@ function openIntro() {
     </div>
   `;
 
+  currentEpisodeIndex = -1;
+  updateEpisodeNav(false);
+
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -897,6 +965,9 @@ function openChallenge() {
     </section>
   `;
 
+  currentEpisodeIndex = -1;
+  updateEpisodeNav(false);
+
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -922,6 +993,7 @@ function chooseChallenge(choice, button) {
 // --------------------------------------------------
 
 renderShelves();
+buildEpisodeNav();
 
 // Navigationslinks funktionieren auch aus der Detailansicht
 document.querySelectorAll(".navbar nav a").forEach(link => {
