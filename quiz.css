@@ -1,0 +1,16 @@
+.quiz-meter{height:6px;background:#ffffff1a;border-radius:3px;overflow:hidden}
+.quiz-meter div{height:100%;background:var(--pink);transition:width .4s}
+#quiz-buehne h2,.quiz-brief h2{font:700 28px 'Space Grotesk';margin:25px 0 10px}
+.quiz-text{color:#d0cbd8;line-height:1.7}
+.quiz-wahl{display:grid;gap:12px;margin-top:20px}
+.quiz-wahl .challenge-option{min-height:0;font-weight:700}
+.quiz-wahl .challenge-option:disabled{cursor:default}
+.quiz-weiter{margin-top:20px}
+.quiz-brief{padding:5px 25px 25px;border:1px solid;border-radius:8px}
+.quiz-brief h2{font-size:40px}
+.quiz-brief small{color:var(--muted)}
+.quiz-brief.zusage{border-color:var(--cyan);background:#5ce5e610}
+.quiz-brief.zusage h2{color:var(--cyan)}
+.quiz-brief.absage{border-color:var(--pink);background:#ff3d9112}
+.quiz-ende{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.finale .secondary-button{margin-left:10px}
