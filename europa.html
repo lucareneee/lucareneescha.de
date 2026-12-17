@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EUROPAFLIX – Europe's Culture, Your Story</title>
   <link rel="stylesheet" href="europa.css">
+  <link rel="stylesheet" href="quiz.css">
   <script src="europa.js" defer></script>
+  <script src="quiz.js" defer></script>
 </head>
 <body>
   <header class="navbar">
-    <a class="logo" href="#home" onclick="showHome(); return false;">
+    <a class="logo" href="#home" onclick="showHome(); return false;">EUROPA<span>FLIX</span></a>
     <nav>
       <a href="#home">Startseite</a>
       <a href="#catalogue">Entdecken</a>
@@ -51,15 +53,15 @@
         </div>
         <p>Wähle einen Titel und tauche tiefer ein.</p>
       </div>
-
       <div id="shelves"></div>
     </section>
 
     <section class="finale" id="finale">
       <div class="eyebrow">EUROPAFLIX INTERACTIVE</div>
       <h2>DU HAST DIE WAHL.</h2>
-      <p>Stell dir vor, du entscheidest, was auf Europas Streamingplattform läuft.</p>
-      <button class="primary-button" onclick="openTopic('challenge')">▶ Starte die Challenge</button>
+      <p>Hol dir eine Filmförderung oder entscheide, was auf Europas Streamingplattform läuft.</p>
+      <button class="primary-button" onclick="openQuiz()">▶ Hol dir die Förderung</button>
+      <button class="secondary-button" onclick="openTopic('challenge')">Streaming-Challenge</button>
     </section>
   </main>
 
