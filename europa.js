@@ -792,11 +792,27 @@ function openEpisode(title, accent = "#ff3d91", tag = "EUROPAFLIX ORIGINAL", sub
     `
     : "";
 
-  const sections = data.sections.map((section, index) => `
-    <article class="episode-card">
-      <span>${String(index + 1).padStart(2, "0")}</span>
-      <h3>${section[0]}</h3>
-      <p>${section[1]}</p>
+    const sections = data.sections.map((section, index) => `
+    <article class="episode-accordion-item">
+      <button
+        class="episode-accordion-trigger"
+        type="button"
+        aria-expanded="false"
+      >
+        <span class="episode-accordion-number">
+          ${String(index + 1).padStart(2, "0")}
+        </span>
+
+        <span class="episode-accordion-title">
+          ${section[0]}
+        </span>
+
+        <span class="episode-accordion-icon">+</span>
+      </button>
+
+      <div class="episode-accordion-content" hidden>
+        <p>${section[1]}</p>
+      </div>
     </article>
   `).join("");
 
@@ -994,6 +1010,43 @@ function chooseChallenge(choice, button) {
 
 renderShelves();
 buildEpisodeNav();
+
+// --------------------------------------------------
+// ACCORDION – IMMER NUR EIN THEMA GEÖFFNET
+// --------------------------------------------------
+
+document.addEventListener("click", event => {
+  const trigger = event.target.closest(".episode-accordion-trigger");
+
+  if (!trigger) return;
+
+  const item = trigger.closest(".episode-accordion-item");
+  const container = item.parentElement;
+  const isOpen = item.classList.contains("is-open");
+
+  // Alle Themen schließen
+  container.querySelectorAll(".episode-accordion-item").forEach(otherItem => {
+    otherItem.classList.remove("is-open");
+
+    const button = otherItem.querySelector(".episode-accordion-trigger");
+    const content = otherItem.querySelector(".episode-accordion-content");
+    const icon = otherItem.querySelector(".episode-accordion-icon");
+
+    button.setAttribute("aria-expanded", "false");
+    content.hidden = true;
+    icon.textContent = "+";
+  });
+
+  // Angeclicktes Thema öffnen, sofern es vorher geschlossen war
+  if (!isOpen) {
+    item.classList.add("is-open");
+
+    trigger.setAttribute("aria-expanded", "true");
+
+    item.querySelector(".episode-accordion-content").hidden = false;
+    item.querySelector(".episode-accordion-icon").textContent = "−";
+  }
+});
 
 // Navigationslinks funktionieren auch aus der Detailansicht
 document.querySelectorAll(".navbar nav a").forEach(link => {
