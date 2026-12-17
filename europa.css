@@ -978,7 +978,9 @@ footer p span { margin-left: 12px; color: #8a8592; }
   font-size: 11px;
 }
 
-/* Inhaltskarten */
+/* =================================
+   EPISODEN – ACCORDION
+================================= */
 
 .episode-section-heading {
   margin: 45px 0 20px;
@@ -990,33 +992,99 @@ footer p span { margin-left: 12px; color: #8a8592; }
 }
 
 .episode-cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 13px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0;
 }
 
-.episode-card {
-  padding: 23px;
-  border-radius: 7px;
-  background: #15141c;
-  border: 1px solid #ffffff16;
+.episode-accordion-item {
+  border-bottom: 1px solid #ffffff25;
 }
 
-.episode-card > span {
-  color: var(--pink);
+.episode-accordion-trigger {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 23px 12px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: color .2s, background .2s;
+}
+
+.episode-accordion-trigger:hover {
+  color: var(--episode-accent, var(--pink));
+  background: #ffffff06;
+}
+
+.episode-accordion-number {
+  min-width: 28px;
+  color: var(--episode-accent, var(--pink));
   font: 700 12px 'Space Grotesk';
 }
 
-.episode-card h3 {
-  font: 700 17px 'Space Grotesk';
-  margin: 15px 0 10px;
+.episode-accordion-title {
+  flex: 1;
+  font: 700 15px 'Space Grotesk';
+  line-height: 1.4;
 }
 
-.episode-card p {
-  color: #c4bfcc;
-  font-size: 13px;
-  line-height: 1.7;
+.episode-accordion-icon {
+  font: 300 25px 'Space Grotesk';
+  color: var(--episode-accent, var(--pink));
+  min-width: 22px;
+  text-align: center;
+}
+
+.episode-accordion-item.is-open {
+  background: #ffffff05;
+}
+
+.episode-accordion-item.is-open .episode-accordion-trigger {
+  color: var(--episode-accent, var(--pink));
+}
+
+.episode-accordion-content {
+  padding: 0 58px 25px;
+}
+
+.episode-accordion-content p {
   margin: 0;
+  color: #c4bfcc;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.episode-accordion-content[hidden] {
+  display: none;
+}
+
+.episode-accordion-trigger:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: -2px;
+}
+
+@media (max-width: 650px) {
+  .episode-accordion-trigger {
+    gap: 12px;
+    padding: 19px 5px;
+  }
+
+  .episode-accordion-title {
+    font-size: 13px;
+  }
+
+  .episode-accordion-content {
+    padding: 0 45px 22px;
+  }
+
+  .episode-accordion-content p {
+    font-size: 13px;
+  }
 }
 
 /* Quellen */
