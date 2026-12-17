@@ -1295,3 +1295,10 @@ footer p span { margin-left: 12px; color: #8a8592; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Abstand unter dem Header auf Tablets */
+@media (min-width: 651px) and (max-width: 1024px) {
+  #detail {
+    padding-top: 100px;
+  }
+}
